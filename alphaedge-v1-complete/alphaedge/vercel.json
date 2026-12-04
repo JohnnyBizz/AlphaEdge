@@ -1,20 +1,3 @@
 {
-  "crons": [
-    {
-      "path": "/api/signals",
-      "schedule": "0 */2 * * *"
-    },
-    {
-      "path": "/api/daily-brief",
-      "schedule": "30 12 * * *"
-    },
-    {
-      "path": "/api/coin-request-digest",
-      "schedule": "0 14 * * 1"
-    },
-    {
-      "path": "/api/zone-alerts",
-      "schedule": "20 */2 * * *"
-    }
-  ]
+  "crons": []
 }
